@@ -28,7 +28,7 @@ A collaborative platform for students to share and access study materials.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/rudraaaaa-05/fswebsite.git
+git clone https://github.com/roger-05/fswebsite.git
 cd fswebsite
 ```
 
